@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ike Adenya — Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo">Ike Adenya </h1>
+      <nav class="nav" id="nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <button id="themeToggle" aria-label="Toggle theme">🌙</button>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container">
+        <h2>Ike Adenya</h2>
+        <p class="lead">Hello! I'm Ike Adenya, a Software Engineer, and this is my portfolio.</p>
+        <div class="hero-links">
+          <a class="btn" href="#projects">See Projects</a>
+          <a class="btn ghost" href="#contact">Contact</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section container">
+      <h3>About Me</h3>
+      <p class="muted">Short bio</p>
+      <div class="two-col">
+        <div>
+          <p>I first started programming as a Game developer on ROBLOX at 12 years old. The concept of
+creating experiences that people could enjoy and be invested in seemed very alluring to me. My
+experience making games and entertaining a fanbase, improving my skills and having that
+improvement validated gave me my much-needed experience in problem-solving and
+optimisation.
+As of now, I work passionately with Python, JavaScript and Lua. I am interested in Web
+Development and Game Development.
+</p>
+        </div>
+        <div>
+          <ul class="social">
+            <li><a href="https://github.com/audreygrid" target="_blank">GitHub</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section container">
+      <h3>Skills</h3>
+      <div class="skill-grid">
+        <div class="skill"><strong>Python</strong><span>Fair</span></div>
+        <div class="skill"><strong>JavaScript</strong><span>Fair</span></div>
+        <div class="skill"><strong>React / Vue</strong><span>Intermediate</span></div>
+        <div class="skill"><strong>Flask / Node</strong><span>Intermediate</span></div>
+        <div class="skill"><strong>Databases</strong><span>Intermediate</span></div>
+        <div class="skill"><strong>UI</strong><span>HTML & CSS</span></div>
+      </div>
+    </section>
+
+    <section id="projects" class="section container">
+      <h3>Projects</h3>
+
+      <div class="projects-controls">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="web">Web</button>
+        <button class="filter" data-filter="mobile">Games</button>
+        <button class="filter" data-filter="tools">Tools</button>
+      </div>
+
+      <div class="projects-grid" id="projectsGrid">
+        <!-- Project card template -->
+        <article class="project-card" data-type="tools" data-title="Physics Engine" data-desc="It speaks for itself doesnt it?" data-tech="HTML, CSS, JavaScript" data-link="#">
+          <div class="thumb">
+            <!-- inline SVG placeholder -->
+             <img src="Blocks.png" alt="Physics Engine">
+
+           <!-- <svg viewBox="0 0 400 240" preserveAspectRatio="none"><rect width="100%" height="100%" fill="#ddd"/><text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-size="20" fill="#888">Project Image</text></svg> -->
+          </div>
+          <div class="card-body">
+            <h4>Physics Engine</h4>
+            <p class="muted">HTML, CSS, JavaScript</p>
+            <div class="card-actions">
+              <button class="view-btn">View</button>
+              <a class="code-link" href="#" target="_blank">Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-type="web" data-title="Moringa Blog Site" data-desc="My final school project. Incorporates React and Flask to create an interactive platform for users to share ideas and information about Software Engineering." data-tech="React, Flask, SQL" data-link="https://moringa-school-daily-dev.vercel.app/">
+          <div class="thumb">
+            <!-- <svg viewBox="0 0 400 240" preserveAspectRatio="none"><rect width="100%" height="100%" fill="#eee"/><text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-size="20" fill="#999">Project Image</text>
+            </svg> -->
+            <img src="Morigng.png" alt="Physics Engine">
+          </div>
+          <div class="card-body">
+            <h4>Moringa Blog Site</h4>
+            <p class="muted">React, Flask, SQL</p>
+            <div class="card-actions">
+              <button class="view-btn">View</button>
+              <a class="code-link" href="https://github.com/Hafifahussein/moringaSchoolDaily.dev-backend" target="_blank">Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-type="mobile" data-title="Command line game" data-desc="A little movable Command Line Character. It emulates game play the same way other 2d game engines do; by clearing the screen every 1/60 seconds and redrawing it — effectively creating a 2d enviroment." data-tech="Python" data-link="#">
+          <div class="thumb">
+            <!-- <svg viewBox="0 0 400 240" preserveAspectRatio="none"><rect width="100%" height="100%" fill="#f6f6f6"/><text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-size="20" fill="#bbb">Project Image</text></svg> -->
+             <img src="Again.png" alt="Physics Engine">
+          </div>
+          <div class="card-body">
+            <h4>Command line game</h4>
+            <p class="muted">Python</p>
+            <div class="card-actions">
+              <button class="view-btn">View</button>
+              <a class="code-link" href="#" target="_blank">Code</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Modal -->
+    <div id="projectModal" class="modal" aria-hidden="true">
+      <div class="modal-content">
+        <button class="modal-close" id="modalClose">✕</button>
+        <div id="modalBody"></div>
+      </div>
+    </div>
+
+    <section id="contact" class="section container">
+      <h3>Contact</h3>
+      <p class="muted">Interested in working together? Send an email or connect via LinkedIn/GitHub.</p>
+      <form id="contactForm" class="contact-form" action="mailto:audreygride@gmail.com" method="get" enctype="text/plain">
+        <input name="subject" placeholder="Subject" required>
+        <textarea name="body" placeholder="Message" rows="6" required></textarea>
+        <div class="form-row">
+          <input name="name" placeholder="Ike Adenya">
+          <input name="email" placeholder="audreygride@gmail.com">
+        </div>
+        <button class="btn" type="submit">Send</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Ike Adenya — All rights reserved</p>
+    </div>
+  </footer>
+
+<script src="script.js"></script>
+</body>
+</html>

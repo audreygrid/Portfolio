@@ -1,0 +1,286 @@
+/* ===========================
+   AESTHETIC COLOR PALETTE
+   =========================== */
+:root{
+  --bg:#fafafa;
+  --text:#1b1f24;
+  --muted:#6f7682;
+  --accent:#7b5cff;
+  --accent-soft:rgba(123,92,255,0.1);
+  --card:#ffffff;
+  --border:rgba(0,0,0,0.08);
+}
+
+[data-theme="dark"]{
+  --bg:#0c0f17;
+  --text:#e6e9ef;
+  --muted:#9da3af;
+  --accent:#9f85ff;
+  --accent-soft:rgba(159,133,255,0.12);
+  --card:#121520;
+  --border:rgba(255,255,255,0.08);
+}
+
+/* Base styles */
+*{ box-sizing:border-box }
+body{
+  font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto;
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.5;
+}
+
+/* ===========================
+   CHATGPT-STYLE SCROLLBAR
+   =========================== */
+
+/* Firefox */
+body{
+  scrollbar-width:thin;
+  scrollbar-color:var(--accent-soft) transparent;
+}
+
+/* Chrome/Edge/Safari */
+body::-webkit-scrollbar{
+  width:6px;
+}
+
+body::-webkit-scrollbar-track{
+  background:transparent;
+}
+
+body::-webkit-scrollbar-thumb{
+  background:var(--accent-soft);
+  border-radius:50px;
+}
+
+body::-webkit-scrollbar-thumb:hover{
+  background:var(--accent);
+}
+
+/* Subtle fade effect like ChatGPT */
+body{
+  scrollbar-gutter:stable both-edges;
+}
+
+/* ===========================
+   REST OF YOUR ORIGINAL STYLES
+   =========================== */
+.container{max-width:1000px;margin:0 auto;padding:1rem}
+.header-inner{display:flex;align-items:center;justify-content:space-between;padding:.5rem 0}
+.logo{font-size:1.1rem;margin:0}
+.nav a{margin:0 .5rem;text-decoration:none;color:var(--text)}
+.nav{display:flex;align-items:center;gap:.25rem}
+.nav-toggle{display:none;border:0;background:transparent;font-size:1.2rem}
+.site-header{border-bottom:1px solid var(--border);position:sticky;top:0;background:var(--bg);z-index:40}
+
+.hero{
+  padding:3rem 0;
+  background:linear-gradient(180deg, var(--accent-soft), transparent);
+}
+
+.hero h2{margin:0 0 .5rem;font-size:1.8rem}
+.lead{color:var(--muted)}
+
+.btn{
+  display:inline-block;padding:.6rem .9rem;border-radius:8px;
+  background:var(--accent);color:white;text-decoration:none;border:0;cursor:pointer
+}
+.btn.ghost{
+  background:transparent;color:var(--accent);
+  border:1px solid var(--accent-soft)
+}
+
+.section{padding:2rem 0}
+.two-col{display:grid;grid-template-columns:1fr 280px;gap:1rem}
+.muted{color:var(--muted)}
+.skill-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0.6rem}
+
+.skill{
+  background:var(--card);padding:.8rem;border-radius:8px;
+  display:flex;justify-content:space-between;align-items:center;
+  border:1px solid var(--border)
+}
+
+.projects-controls{margin:1rem 0}
+.filter{
+  padding:.4rem .6rem;border:1px solid var(--border);
+  background:transparent;border-radius:6px;cursor:pointer
+}
+.filter.active{
+  background:var(--accent);
+  color:white;
+  border-color:transparent
+}
+
+.projects-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem
+}
+.project-card{
+  background:var(--card);border-radius:8px;overflow:hidden;
+  box-shadow:0 6px 18px rgba(0,0,0,0.04);
+  border:1px solid var(--border)
+}
+.project-card .thumb{height:140px;display:block}
+.card-body{padding:0.8rem}
+.card-actions{display:flex;gap:.5rem;align-items:center;margin-top:.5rem}
+.view-btn{
+  background:transparent;border:1px solid var(--border);
+  padding:.4rem .6rem;border-radius:6px;cursor:pointer
+}
+.code-link{
+  text-decoration:none;padding:.45rem .6rem;
+  border-radius:6px;border:1px solid var(--border)
+}
+
+.modal{
+  position:fixed;inset:0;display:none;align-items:center;justify-content:center;
+  background:rgba(0,0,0,0.5);z-index:80
+}
+.modal[aria-hidden="false"]{display:flex}
+.modal-content{
+  background:var(--bg);max-width:860px;width:95%;
+  border-radius:10px;overflow:auto;padding:1rem;position:relative;
+  border:1px solid var(--border)
+}
+.modal-close{
+  position:absolute;right:10px;top:10px;border:0;background:transparent;
+  font-size:1.1rem;cursor:pointer;color:var(--text)
+}
+
+.contact-form{display:grid;gap:.6rem}
+.contact-form input,.contact-form textarea{
+  padding:.6rem;border-radius:8px;border:1px solid var(--border)
+}
+.form-row{display:flex;gap:.6rem}
+.site-footer{
+  border-top:1px solid var(--border);
+  padding:1rem 0;text-align:center;color:var(--muted)
+}
+
+@media (max-width:800px){
+  .two-col{grid-template-columns:1fr}
+  .nav{display:none}
+  .nav-toggle{display:block}
+}
+
+/* ===========================
+   FULLY HIDDEN SCROLLBAR
+   =========================== */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow-y: auto; /* allow scrolling */
+}
+
+/* Firefox */
+body {
+  scrollbar-width: none;
+}
+
+/* Chrome, Edge, Safari */
+body::-webkit-scrollbar {
+  width: 0px;
+  background: transparent;
+}
+
+
+/* ===========================
+   SKILLS COLORFUL UPDATE
+   =========================== */
+.skill:nth-child(1) { background: linear-gradient(135deg, #ff6b6b, #f06595); color: #fff; }
+.skill:nth-child(2) { background: linear-gradient(135deg, #4dabf7, #15aabf); color: #fff; }
+.skill:nth-child(3) { background: linear-gradient(135deg, #51cf66, #37b24d); color: #fff; }
+.skill:nth-child(4) { background: linear-gradient(135deg, #fcc419, #ff922b); color: #fff; }
+.skill:nth-child(5) { background: linear-gradient(135deg, #845ef7, #5c7cfa); color: #fff; }
+.skill:nth-child(6) { background: linear-gradient(135deg, #ff922b, #ff6b6b); color: #fff; }
+
+.skill:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+/* ===========================
+   PROJECT CARD HOVER UPDATE
+   =========================== */
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(0,0,0,0.12);
+}
+
+/* ===========================
+   BUTTON HOVER UPDATE
+   =========================== */
+.btn:hover {
+  background: #5a42d0;
+  transition: background 0.3s;
+}
+
+.view-btn:hover {
+  background: var(--accent-soft);
+}
+
+.code-link:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+/* ===========================
+   FORM INPUT FOCUS
+   =========================== */
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: var(--accent);
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+/* ===========================
+   IMAGE THUMB UPDATE
+   =========================== */
+.project-card .thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.typewriter::after {
+  content: '|';
+  display: inline-block;
+  margin-left: 2px;
+  animation: blink 1s infinite;
+  color: var(--accent);
+}
+
+@keyframes blink {
+  0%, 50%, 100% { opacity: 1; }
+  25%, 75% { opacity: 0; }
+}
+
+/* ===========================
+   HERO TEXT SIZE UPDATE
+   =========================== */
+.hero h2 {
+  font-size: 4rem; /* bigger name */
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.hero p.lead {
+  font-size: 4.5rem; /* bigger subtitle */
+  margin-top: 0.5rem;
+  line-height: 1.4;
+}
+
+/* optional: responsive adjustment */
+@media (max-width:800px) {
+  .hero h2 {
+    font-size: 3.2rem;
+  }
+  .hero p.lead {
+    font-size: 1.2rem;
+  }
+}
